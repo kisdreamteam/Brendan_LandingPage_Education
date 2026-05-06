@@ -6,12 +6,14 @@ type LandingLogoProps = {
 
 export default function LandingLogo({ className }: LandingLogoProps) {
   return (
-    <Image
-      className={className}
-      src="/images/landing/landing-kis-logo.png"
-      alt="Landing logo"
-      width={120}
-      height={120}
-    />
+    <div className="absolute -bottom-28 right-12">
+      <Image
+        className={className}
+        src="/images/landing/landing-kis-logo.png"
+        alt="Landing logo"
+        width={200}
+        height={200} 
+      />
+    </div>    
   );
 }

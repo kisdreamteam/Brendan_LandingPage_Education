@@ -7,5 +7,11 @@ type LandingNavLinkProps = {
 };
 
 export default function LandingNavLink({ href, children }: LandingNavLinkProps) {
-  return <Link href={href}>{children}</Link>;
+  return (
+    <Link 
+      href={href}
+      className="text-blue-600 hover:text-blue-800 font-bold"
+    >
+      {children}</Link>
+  );
 }
